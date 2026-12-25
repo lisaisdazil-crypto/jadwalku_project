@@ -1,0 +1,6 @@
+{
+  "java.import.gradle.enabled": false,
+  "java.import.gradle.wrapper.enabled": false,
+  "java.gradle.buildServer.enabled": "off",
+  "java.configuration.updateBuildConfiguration": "disabled"
+}
